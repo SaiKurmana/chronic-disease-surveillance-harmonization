@@ -8,7 +8,7 @@ without going back to the original sources and their documentation.
 ## Reviewer quick reference
 
 Three handling decisions affect what the outputs show. Each is explained in full
-below. Counts are generated from the current snapshot (<!--m:snapshot_dates-->2026-11-05 to 2026-11-28<!--/m-->); the full tables are in
+below. Counts are generated from the current snapshot (<!--m:snapshot_dates-->2026-11-05 to 2026-12-21<!--/m-->); the full tables are in
 [`analysis/output/gap_report.md`](../analysis/output/gap_report.md) (sections 6 and 9).
 
 | Decision | What it means | Count (current snapshot) | Where to check |
