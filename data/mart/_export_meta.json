@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-28T02:23:51+00:00",
+  "exported_at": "2026-12-21T19:11:38+00:00",
   "row_counts": {
     "fct_indicator_estimates": 128043,
     "dim_indicator": 5,
@@ -32,12 +32,12 @@
     },
     "usdss_state": {
       "dataset_id": "b559-sbez",
-      "file": "usdss_state/usdss_state__20261128T022337Z.parquet",
+      "file": "usdss_state/usdss_state__20261221T191128Z.parquet",
       "filter": "indicator in ('Diagnosed Diabetes','Newly Diagnosed Diabetes') AND unit in ('Percentage','Rate per 1,000')",
       "filter_hash": "814df961e79b",
-      "loaded_at": "2026-11-28T02:23:37+00:00",
+      "loaded_at": "2026-12-21T19:11:28+00:00",
       "rows": 65988,
-      "source_rows_updated_at": 1794951500
+      "source_rows_updated_at": 1797874413
     },
     "vehss_brfss": {
       "dataset_id": "vkwg-yswv",

@@ -157,7 +157,7 @@ docs/                    architecture, harmonization report, SOP, data dictionar
 ## Data sources
 
 All public, aggregate and de-identified. No PHI and no licensed or commercial data.
-Pulled <!--m:snapshot_dates-->2026-11-05 to 2026-11-28<!--/m--> through the Socrata API (per-source pull times in
+Pulled <!--m:snapshot_dates-->2026-11-05 to 2026-12-21<!--/m--> through the Socrata API (per-source pull times in
 [`data/sample/_manifest.json`](data/sample/_manifest.json)).
 
 1. Centers for Disease Control and Prevention. *USDSS State Burden/Magnitude Diabetes Indicators* (U.S. Diabetes Surveillance System). data.cdc.gov, dataset `b559-sbez`. <https://data.cdc.gov/d/b559-sbez>
